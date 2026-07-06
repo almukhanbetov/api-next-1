@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: api-1-postgres
+    environment:
+      POSTGRES_DB: api_1_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: Zxcvbnm123
+    ports:
+      - "5440:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
